@@ -1,0 +1,6 @@
+{
+  "name": "ERUM Beauty Studio",
+  "description": "Luxury Beauty Studio & Premium Bridal Makeup Salon in Hyderabad, Pakistan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
